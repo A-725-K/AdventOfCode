@@ -4,6 +4,12 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 3
+Today I was presented with a nice grid problem! Very straightforward the part 1,
+with just a small precaution to boundaries checks, but quite simple. The second
+one required some very simple math to figure out, slightly more complex to implement
+but, all in all I got it almost immediately. So far so good!
+
 # Day 2
 I would've never been able to solve this problem if I wouldn't been exposed to
 past few years. The only struggle I had, besides some minor quirks with the
@@ -24,7 +30,7 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |---|---|
 |1|$\textcolor{gold}{\textsf{**}}$|
 |2|$\textcolor{gold}{\textsf{**}}$|
-|3||
+|3|$\textcolor{gold}{\textsf{**}}$|
 |4||
 |5||
 |6||
