@@ -4,6 +4,20 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 4
+I hit the first wall after only 4 days, amazing! :( I literally couldn't come up
+with any solution for the first half of the riddle. I was thinking to use some kind
+of `sliding-window` algorithm, but couldn't really figure out how to implement it.
+In addition, few of the solution I came up with were miserably failing on slightly
+more elaborate test cases. Eventually I resorted to a video from the Youtube channel
+of [@chrisbiscardi](https://www.youtube.com/@chrisbiscardi), a fellow Rustacean who
+made a great video where he details a very simple and elegant solution. The idea is
+to grow sequences from the beginning of the barcode and identify any colliding overlap.
+After his explaination, writing the code was quite immediate, just needed to be
+careful in checking boundaries especially when verifying the last bit of the string,
+and using a set to determine the "easy" case where there is only one character readable
+in the barcode. The second part, surprisingly was basically given for free. Ouch!
+
 # Day 3
 Today I was presented with a nice grid problem! Very straightforward the part 1,
 with just a small precaution to boundaries checks, but quite simple. The second
@@ -31,7 +45,7 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |1|$\textcolor{gold}{\textsf{**}}$|
 |2|$\textcolor{gold}{\textsf{**}}$|
 |3|$\textcolor{gold}{\textsf{**}}$|
-|4||
+|4|$\textcolor{gold}{\textsf{**}}$|
 |5||
 |6||
 |7||
