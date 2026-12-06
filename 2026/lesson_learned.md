@@ -4,6 +4,9 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 6
+TODO ...
+
 # Day 5
 What a day! This was so far the weirdest for this year. I was able to complete it
 in a timely way, with an algorithm that I am almost sure it is the optimal, but for
@@ -53,8 +56,8 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |2|$\textcolor{gold}{\textsf{**}}$|
 |3|$\textcolor{gold}{\textsf{**}}$|
 |4|$\textcolor{gold}{\textsf{**}}$|
-|5||
-|6||
+|5|$\textcolor{gold}{\textsf{**}}$|
+|6|$\textcolor{silver}{\textsf{*}}$|
 |7||
 |8||
 |9||
