@@ -4,6 +4,9 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 7
+TODO ...
+
 # Day 6
 TODO ...
 
@@ -58,7 +61,7 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |4|$\textcolor{gold}{\textsf{**}}$|
 |5|$\textcolor{gold}{\textsf{**}}$|
 |6|$\textcolor{silver}{\textsf{*}}$|
-|7||
+|7|$\textcolor{silver}{\textsf{*}}$|
 |8||
 |9||
 |10||
