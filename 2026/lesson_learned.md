@@ -4,6 +4,22 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 8
+This is amazing! I didn't expect to be able to solve entirely on my own a problem in
+an advanced phase of AoC :) The first star was very easy to obtain, just a matter of
+producing a long enough string following the rules, and checking the correct indexs. EZ.
+The second half initially scared me, when I saw that 10^13 factor I didn't know how to
+approach it. I didn't even tried to generate such a string, it takes 2sec of basic math
+to understand that it would not be feasible to compute, even by using the entirety of the
+RAM existing on the planet. So the only possibility is to reverse-engineer the index that
+produced the character far away in the string. The generation algorithm can be inverted to
+some extent, so that we know exactly what interval of indices was used to produce a piece
+of the string at a higher range (+ the reverse process). I wrote down the process on paper
+and did some small experiments with *waaaaaay* shorter strings, using the same seed of the
+example, so I could verify more easily the results. After several off-by-one adjustments in
+various parts of my algorithm, I managed to crack the code and execute in almost instant
+time. Incredible!
+
 # Day 7
 TODO ...
 
@@ -62,7 +78,7 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |5|$\textcolor{gold}{\textsf{**}}$|
 |6|$\textcolor{silver}{\textsf{*}}$|
 |7|$\textcolor{silver}{\textsf{*}}$|
-|8||
+|8|$\textcolor{gold}{\textsf{**}}$|
 |9||
 |10||
 |11||
