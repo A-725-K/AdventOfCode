@@ -4,6 +4,27 @@ when solving the AoC challenges, and how can I improve myself next
 time I will face a similar problem. As well as some noticeable facts that
 happened during the AoC.
 
+# Day 10
+This day drained completely my energies! I solved part 1 basically at the first try,
+with the BFS algorithm I came up with. Then I started to tackle the second, and while
+I thought it wouldn't have been too difficult I was completely wrong! Or well, not
+entirely, but boy if it took me long enough to realize what I was doing wrong... First
+I started with a generalization of the algorithm used in part 1, but soon enough I
+realized that was not the correct approach to get to the solution in a reasonable amount
+of time (and space). Then I started investigating a new possibility using the previous
+visited cell to avoid looping between the same two nodes, but I didn't get far with that
+idea. Eventually I realised some form of `A*` was needed to find the correct answer and,
+while finding the heuristic was surprisingly simple, the implementation was where I spent
+most of the time. I made one silly mistake, but it took me several hours of debugging to
+found it. When the search of `A*` reach the goal, it finds already the optimal solution,
+because at each step the algorithm choose the sub-optimal next element. So when the exit
+condition is satisfied it is fine to terminate the algorithm (`break`). What I did
+instead was to `continue` the research in the hope to get to a better result. The code
+ran for ~1.5h and eventually got killed by the OOM killer :(. In the meantime I tried many
+different heuristics, tried to add useless memoization tables or similar mechanisms to
+microptimize the code, while the problem was much bigger and subtle at the same time.
+Anyhow, somehow I managed to finish it, and it gave me some hope! Almost there!
+
 # Day 8
 This is amazing! I didn't expect to be able to solve entirely on my own a problem in
 an advanced phase of AoC :) The first star was very easy to obtain, just a matter of
@@ -80,6 +101,6 @@ the most optimized solution, but it was only to start the engine! Let's go!
 |7|$\textcolor{silver}{\textsf{*}}$|
 |8|$\textcolor{gold}{\textsf{**}}$|
 |9||
-|10||
+|10|$\textcolor{gold}{\textsf{**}}$|
 |11||
 |12||
