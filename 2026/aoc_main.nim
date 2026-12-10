@@ -74,7 +74,7 @@ proc main() =
 
   var lines = readFile(inputFilename)
     .splitLines(keepEol=false)
-    .filter(s => not isEmptyOrWhitespace(s))
+    # .filter(s => not isEmptyOrWhitespace(s))
 
   if taskKey notin tasks:
     echo &"This tasks has not been registered yet: {taskKey}"
